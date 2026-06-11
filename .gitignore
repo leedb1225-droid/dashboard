@@ -40,6 +40,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# data dumps
+# data dumps (specific files only, not package.json or tsconfig.json)
+courses*.json
+remote_courses.json
+supabase*.json
+
+# large binaries
 *.zip
-*.json
